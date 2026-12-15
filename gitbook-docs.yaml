@@ -258,3 +258,9 @@ site:
           content:
             directory: ./arare/ko
             language: ko
+    - type: section-group
+      key: section-group-1
+      title: iOS
+      icon: apple-whole
+      draft: true
+      children: []
