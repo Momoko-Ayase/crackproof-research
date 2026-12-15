@@ -47,12 +47,14 @@ site:
             language: ko
     - type: section
       key: section-7
-      title: English
-      path: english
+      title: iOS
+      path: ios
+      description: ""
+      icon: apple-whole
       children:
         - type: space
           key: space-31
-          title: English
+          title: iOS
           path: english
           default: true
           draft: true
