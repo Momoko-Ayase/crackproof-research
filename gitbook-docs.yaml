@@ -60,6 +60,13 @@ site:
           draft: true
           content:
             directory: ./english
+        - type: space
+          key: space-32
+          title: 简体中文
+          path: jian-ti-zhong-wen
+          draft: true
+          content:
+            directory: ./ios/jian-ti-zhong-wen
     - type: section
       key: section-1
       title: Windows
