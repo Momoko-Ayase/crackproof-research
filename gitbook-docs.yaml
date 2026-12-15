@@ -142,7 +142,6 @@ site:
           title: English
           path: en
           default: true
-          draft: true
           content:
             directory: ./english
         - type: space
