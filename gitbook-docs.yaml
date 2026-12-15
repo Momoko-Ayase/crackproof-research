@@ -54,8 +54,8 @@ site:
       children:
         - type: space
           key: space-31
-          title: iOS
-          path: english
+          title: English
+          path: en
           default: true
           draft: true
           content:
