@@ -46,28 +46,6 @@ site:
             directory: ./home/ko
             language: ko
     - type: section
-      key: section-7
-      title: iOS
-      path: ios
-      description: ""
-      icon: apple-whole
-      children:
-        - type: space
-          key: space-31
-          title: English
-          path: en
-          default: true
-          draft: true
-          content:
-            directory: ./english
-        - type: space
-          key: space-32
-          title: 简体中文
-          path: jian-ti-zhong-wen
-          draft: true
-          content:
-            directory: ./ios/jian-ti-zhong-wen
-    - type: section
       key: section-1
       title: Windows
       path: windows
@@ -152,6 +130,28 @@ site:
           content:
             directory: ./internals/android-so/ko
             language: ko
+    - type: section
+      key: section-7
+      title: iOS
+      path: ios
+      description: ""
+      icon: apple-whole
+      children:
+        - type: space
+          key: space-31
+          title: English
+          path: en
+          default: true
+          draft: true
+          content:
+            directory: ./english
+        - type: space
+          key: space-32
+          title: 简体中文
+          path: zh-cn
+          draft: true
+          content:
+            directory: ./ios/jian-ti-zhong-wen
     - type: section
       key: section-2
       title: Reference
