@@ -151,6 +151,30 @@ site:
           draft: true
           content:
             directory: ./ios/jian-ti-zhong-wen
+        - type: space
+          key: space-33
+          title: 繁體中文
+          path: fan-ti-zhong-wen
+          draft: true
+          content:
+            directory: ./ios/fan-ti-zhong-wen
+            language: zh-tw
+        - type: space
+          key: space-34
+          title: 日本語
+          path: ri-ben-yu
+          draft: true
+          content:
+            directory: ./ios/ri-ben-yu
+            language: ja
+        - type: space
+          key: space-35
+          title: 한국어
+          path: undefined
+          draft: true
+          content:
+            directory: ./ios/undefined
+            language: ko
     - type: section
       key: section-2
       title: Reference
