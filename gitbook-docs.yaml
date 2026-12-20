@@ -143,37 +143,39 @@ site:
           path: en
           default: true
           content:
-            directory: ./english
+            directory: ./internals/ios/en
+            language: en
         - type: space
           key: space-32
           title: 简体中文
           path: zh-cn
           draft: true
           content:
-            directory: ./ios/jian-ti-zhong-wen
+            directory: ./internals/ios/zh-cn
+            language: zh
         - type: space
           key: space-33
           title: 繁體中文
-          path: fan-ti-zhong-wen
+          path: zh-tw
           draft: true
           content:
-            directory: ./ios/fan-ti-zhong-wen
+            directory: ./internals/ios/zh-tw
             language: zh-tw
         - type: space
           key: space-34
           title: 日本語
-          path: ri-ben-yu
+          path: ja
           draft: true
           content:
-            directory: ./ios/ri-ben-yu
+            directory: ./internals/ios/ja
             language: ja
         - type: space
           key: space-35
           title: 한국어
-          path: undefined
+          path: ko
           draft: true
           content:
-            directory: ./ios/undefined
+            directory: ./internals/ios/ko
             language: ko
     - type: section
       key: section-2
