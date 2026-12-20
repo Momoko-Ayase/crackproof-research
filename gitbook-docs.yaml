@@ -149,7 +149,6 @@ site:
           key: space-32
           title: 简体中文
           path: zh-cn
-          draft: true
           content:
             directory: ./internals/ios/zh-cn
             language: zh
@@ -157,7 +156,6 @@ site:
           key: space-33
           title: 繁體中文
           path: zh-tw
-          draft: true
           content:
             directory: ./internals/ios/zh-tw
             language: zh-tw
@@ -165,7 +163,6 @@ site:
           key: space-34
           title: 日本語
           path: ja
-          draft: true
           content:
             directory: ./internals/ios/ja
             language: ja
@@ -173,7 +170,6 @@ site:
           key: space-35
           title: 한국어
           path: ko
-          draft: true
           content:
             directory: ./internals/ios/ko
             language: ko
