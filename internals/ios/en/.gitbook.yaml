@@ -6,6 +6,7 @@ structure:
 
 redirects:
   # Preserve top-level paths from the previous parent-page layout.
+  page: README.md
   file-format: file-format/file-format.md
   runtime: runtime/runtime.md
   metadata: metadata/metadata.md
